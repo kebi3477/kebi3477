@@ -55,11 +55,11 @@ AI를 질문에 답하는 도구가 아니라 **같이 일하는 팀**으로 씁
 
 ### ✍️ 최근 글
 
-<!-- BLOG-POST-LIST:START -->- [관리 웹에 기관 관리자 역할 추가: 기본 차단 RBAC와 VPN 없는 기능 분리](https://blog.kebi.dev/blog/2026-11-27-multi-tenant-rbac-default-deny-admin-api/) <sub>2026.11.27</sub>
+<!-- BLOG-POST-LIST:START -->- [Flutter 레이아웃 함정 모음: Material 3 구분선 색, 키보드와 바텀시트, 탭바](https://blog.kebi.dev/blog/2026-11-28-flutter-layout-pitfalls-material3-divider-bottom-sheet/) <sub>2026.11.28</sub>
+- [Flutter 앱에 영어 오류 원문이 뜰 때: 한글 오류 변환과 스켈레톤 로딩](https://blog.kebi.dev/blog/2026-11-28-flutter-error-message-mapping-skeleton-loading/) <sub>2026.11.28</sub>
+- [관리 웹에 기관 관리자 역할 추가: 기본 차단 RBAC와 VPN 없는 기능 분리](https://blog.kebi.dev/blog/2026-11-27-multi-tenant-rbac-default-deny-admin-api/) <sub>2026.11.27</sub>
 - [Electron 재시작 후 자동 로그인 풀림: refresh 쿠키 이름 불일치와 safeStorage 백업](https://blog.kebi.dev/blog/2026-11-27-electron-refresh-cookie-name-mismatch-auto-login/) <sub>2026.11.27</sub>
 - [선불 충전 지갑 설계: 원장 기반 잔액, 멱등 충전, 환불 시 마이너스 잔액](https://blog.kebi.dev/blog/2026-11-25-prepaid-wallet-ledger-idempotent-charge/) <sub>2026.11.25</sub>
-- [서드파티 앱 웹뷰 임베드 인증 설계: 장기 API 키와 1회용 실행 토큰 분리](https://blog.kebi.dev/blog/2026-11-25-webview-embed-api-key-one-time-token/) <sub>2026.11.25</sub>
-- [음성 인식 엔진 두 개 섞어 쓰기: 언어 기준 라우팅과 Azure Speech 번역 경로](https://blog.kebi.dev/blog/2026-11-24-dual-stt-engine-language-routing-azure-speech/) <sub>2026.11.24</sub>
 <!-- BLOG-POST-LIST:END -->
 
 <sub>매일 [blog.kebi.dev](https://blog.kebi.dev) RSS에서 자동으로 갱신됩니다.</sub>
