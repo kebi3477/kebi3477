@@ -55,11 +55,11 @@ AI를 질문에 답하는 도구가 아니라 **같이 일하는 팀**으로 씁
 
 ### ✍️ 최근 글
 
-<!-- BLOG-POST-LIST:START -->- [대중교통 경로 정렬: 도착 시간 대신 환승·도보 벌점 점수로 순위 매기기](https://blog.kebi.dev/blog/2026-12-02-transit-route-ranking-transfer-walk-penalty/) <sub>2026.12.02</sub>
+<!-- BLOG-POST-LIST:START -->- [Flutter 지도 위 오버레이를 켜면 지도가 초기 위치로 돌아가는 이유: 위젯 트리와 State 재생성](https://blog.kebi.dev/blog/2026-12-05-flutter-map-widget-rebuild-state-loss-stack-overlay/) <sub>2026.12.05</sub>
+- [Flutter 사진 여러 장 업로드 실패: Dio 타임아웃과 서버 &#39;Request aborted&#39;](https://blog.kebi.dev/blog/2026-12-05-flutter-dio-multipart-upload-timeout-request-aborted/) <sub>2026.12.05</sub>
+- [대중교통 경로 정렬: 도착 시간 대신 환승·도보 벌점 점수로 순위 매기기](https://blog.kebi.dev/blog/2026-12-02-transit-route-ranking-transfer-walk-penalty/) <sub>2026.12.02</sub>
 - [소수 언어 TTS에 Gemini TTS 붙이기: Web Speech API에 목소리가 없을 때](https://blog.kebi.dev/blog/2026-12-02-gemini-tts-minority-languages-web-speech-api/) <sub>2026.12.02</sub>
 - [응답에 언어 코드가 없는 STT에서 자동 언어 인식 구현하기: 공통 엔진 선택과 문장 단위 언어 판별](https://blog.kebi.dev/blog/2026-12-01-stt-auto-language-detection-without-language-code/) <sub>2026.12.01</sub>
-- [Gemini Live 실시간 음성 인식 10분 세션 한도 넘기기: 세션 겹치기 인계](https://blog.kebi.dev/blog/2026-12-01-gemini-live-session-limit-overlap-handoff/) <sub>2026.12.01</sub>
-- [Sentry 웹훅으로 Slack 오류 알림과 자동 수정 PR 만들기: 서명 검증과 함정](https://blog.kebi.dev/blog/2026-11-30-sentry-webhook-slack-alert-auto-fix/) <sub>2026.11.30</sub>
 <!-- BLOG-POST-LIST:END -->
 
 <sub>매일 [blog.kebi.dev](https://blog.kebi.dev) RSS에서 자동으로 갱신됩니다.</sub>
