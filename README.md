@@ -55,11 +55,11 @@ AI를 질문에 답하는 도구가 아니라 **같이 일하는 팀**으로 씁
 
 ### ✍️ 최근 글
 
-<!-- BLOG-POST-LIST:START -->- [한글 hwpx 양식을 코드로 채우기: XML 편집과 LibreOffice H2Orestart 검증](https://blog.kebi.dev/blog/2026-12-08-hwpx-fill-form-xml-libreoffice-h2orestart/) <sub>2026.12.08</sub>
+<!-- BLOG-POST-LIST:START -->- [고정 선택 도구의 한계를 넘어: MCP 도구 서버로 AI CLI가 편집기를 직접 조작하게 하기](https://blog.kebi.dev/blog/2026-12-09-mcp-tool-server-ai-cli-desktop-editor/) <sub>2026.12.09</sub>
+- [PHP-FPM 풀 분리로 긴 요청만 타임아웃 늘리기: request_terminate_timeout과 Apache 라우팅](https://blog.kebi.dev/blog/2026-12-09-php-fpm-pool-split-request-terminate-timeout-apache/) <sub>2026.12.09</sub>
+- [한글 hwpx 양식을 코드로 채우기: XML 편집과 LibreOffice H2Orestart 검증](https://blog.kebi.dev/blog/2026-12-08-hwpx-fill-form-xml-libreoffice-h2orestart/) <sub>2026.12.08</sub>
 - [서버 이전 무중단 전환: DNS 변경 전에 옛 서버를 리버스 프록시로 바꾸기](https://blog.kebi.dev/blog/2026-12-08-server-migration-reverse-proxy-before-dns-cutover/) <sub>2026.12.08</sub>
 - [Electron 맥 앱에 whisper.cpp&lpar;Metal&rpar; 내장하기: Homebrew 없이 자막 엔진 배포](https://blog.kebi.dev/blog/2026-12-07-bundle-whisper-cpp-metal-electron-macos/) <sub>2026.12.07</sub>
-- [electron-updater 업데이트가 PC 종료 시 설치 안 될 때: autoInstallOnAppQuit의 함정](https://blog.kebi.dev/blog/2026-12-07-electron-updater-autoinstallonappquit-shutdown-not-installed/) <sub>2026.12.07</sub>
-- [후반 시계가 30:00부터 이어질 때 경과 시간이 두 번 더해지던 경기 시계 파서 버그](https://blog.kebi.dev/blog/2026-12-06-live-match-clock-parser-second-half-offset-bug/) <sub>2026.12.06</sub>
 <!-- BLOG-POST-LIST:END -->
 
 <sub>매일 [blog.kebi.dev](https://blog.kebi.dev) RSS에서 자동으로 갱신됩니다.</sub>
