@@ -55,11 +55,11 @@ AI를 질문에 답하는 도구가 아니라 **같이 일하는 팀**으로 씁
 
 ### ✍️ 최근 글
 
-<!-- BLOG-POST-LIST:START -->- [LLM 묶음 번역 진행률이 0%에 멈춰 보일 때: 소요 시간 추정 진행률 만들기](https://blog.kebi.dev/blog/2026-12-10-llm-batch-translation-progress-bar-estimate/) <sub>2026.12.10</sub>
+<!-- BLOG-POST-LIST:START -->- [Flutter 펜 그리기 중 두 손가락 터치: ScaleGestureRecognizer onScaleEnd 함정](https://blog.kebi.dev/blog/2026-12-11-flutter-scalegesturerecognizer-two-finger-cancel-drawing/) <sub>2026.12.11</sub>
+- [macOS 27 데스크탑 전환 시 창이 화면 밖으로 밀리는 문제와 activeSpaceDidChange 타이밍](https://blog.kebi.dev/blog/2026-12-11-macos-27-spaces-switch-window-offscreen-activespacedidchange/) <sub>2026.12.11</sub>
+- [LLM 묶음 번역 진행률이 0%에 멈춰 보일 때: 소요 시간 추정 진행률 만들기](https://blog.kebi.dev/blog/2026-12-10-llm-batch-translation-progress-bar-estimate/) <sub>2026.12.10</sub>
 - [SMTP 554 5.7.1 sender address is unauthorized: 보내는 주소와 Reply-To 분리하기](https://blog.kebi.dev/blog/2026-12-10-smtp-554-sender-address-unauthorized-reply-to/) <sub>2026.12.10</sub>
 - [고정 선택 도구의 한계를 넘어: MCP 도구 서버로 AI CLI가 편집기를 직접 조작하게 하기](https://blog.kebi.dev/blog/2026-12-09-mcp-tool-server-ai-cli-desktop-editor/) <sub>2026.12.09</sub>
-- [PHP-FPM 풀 분리로 긴 요청만 타임아웃 늘리기: request_terminate_timeout과 Apache 라우팅](https://blog.kebi.dev/blog/2026-12-09-php-fpm-pool-split-request-terminate-timeout-apache/) <sub>2026.12.09</sub>
-- [한글 hwpx 양식을 코드로 채우기: XML 편집과 LibreOffice H2Orestart 검증](https://blog.kebi.dev/blog/2026-12-08-hwpx-fill-form-xml-libreoffice-h2orestart/) <sub>2026.12.08</sub>
 <!-- BLOG-POST-LIST:END -->
 
 <sub>매일 [blog.kebi.dev](https://blog.kebi.dev) RSS에서 자동으로 갱신됩니다.</sub>
