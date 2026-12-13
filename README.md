@@ -55,11 +55,11 @@ AI를 질문에 답하는 도구가 아니라 **같이 일하는 팀**으로 씁
 
 ### ✍️ 최근 글
 
-<!-- BLOG-POST-LIST:START -->- [Flutter 펜 그리기 중 두 손가락 터치: ScaleGestureRecognizer onScaleEnd 함정](https://blog.kebi.dev/blog/2026-12-11-flutter-scalegesturerecognizer-two-finger-cancel-drawing/) <sub>2026.12.11</sub>
+<!-- BLOG-POST-LIST:START -->- [맥 로컬 한국어 STT 비교: Qwen3-ASR vs Whisper large-v3-turbo&lpar;MLX&rpar;](https://blog.kebi.dev/blog/2026-12-12-local-stt-qwen3-asr-vs-whisper-mlx/) <sub>2026.12.12</sub>
+- [Flutter 네이버 지도 경로가 너무 확대될 때: 512px 타일 줌 기준과 초기 카메라 계산](https://blog.kebi.dev/blog/2026-12-12-flutter-naver-map-zoom-fit-bounds-camera/) <sub>2026.12.12</sub>
+- [Flutter 펜 그리기 중 두 손가락 터치: ScaleGestureRecognizer onScaleEnd 함정](https://blog.kebi.dev/blog/2026-12-11-flutter-scalegesturerecognizer-two-finger-cancel-drawing/) <sub>2026.12.11</sub>
 - [macOS 27 데스크탑 전환 시 창이 화면 밖으로 밀리는 문제와 activeSpaceDidChange 타이밍](https://blog.kebi.dev/blog/2026-12-11-macos-27-spaces-switch-window-offscreen-activespacedidchange/) <sub>2026.12.11</sub>
 - [LLM 묶음 번역 진행률이 0%에 멈춰 보일 때: 소요 시간 추정 진행률 만들기](https://blog.kebi.dev/blog/2026-12-10-llm-batch-translation-progress-bar-estimate/) <sub>2026.12.10</sub>
-- [SMTP 554 5.7.1 sender address is unauthorized: 보내는 주소와 Reply-To 분리하기](https://blog.kebi.dev/blog/2026-12-10-smtp-554-sender-address-unauthorized-reply-to/) <sub>2026.12.10</sub>
-- [고정 선택 도구의 한계를 넘어: MCP 도구 서버로 AI CLI가 편집기를 직접 조작하게 하기](https://blog.kebi.dev/blog/2026-12-09-mcp-tool-server-ai-cli-desktop-editor/) <sub>2026.12.09</sub>
 <!-- BLOG-POST-LIST:END -->
 
 <sub>매일 [blog.kebi.dev](https://blog.kebi.dev) RSS에서 자동으로 갱신됩니다.</sub>
