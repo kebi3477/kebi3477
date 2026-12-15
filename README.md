@@ -55,11 +55,11 @@ AI를 질문에 답하는 도구가 아니라 **같이 일하는 팀**으로 씁
 
 ### ✍️ 최근 글
 
-<!-- BLOG-POST-LIST:START -->- [카카오 로컬 키워드 검색에서 역 이름이 안 나올 때: 거리순 정렬과 정확도순 전환](https://blog.kebi.dev/blog/2026-12-13-kakao-local-keyword-search-distance-accuracy-sort/) <sub>2026.12.13</sub>
+<!-- BLOG-POST-LIST:START -->- [AI 에이전트에 브라우저 조작 도구를 붙일 때 만난 함정: 도구 설명 누락, 캡처 타이밍, 경로 가드 오판](https://blog.kebi.dev/blog/2026-12-14-ai-agent-browser-tool-pitfalls-screenshot/) <sub>2026.12.14</sub>
+- [Slack 표 블록이 invalid_blocks로 거절될 때: column_settings의 null이 원인](https://blog.kebi.dev/blog/2026-12-14-slack-table-block-invalid-blocks-column-settings/) <sub>2026.12.14</sub>
+- [카카오 로컬 키워드 검색에서 역 이름이 안 나올 때: 거리순 정렬과 정확도순 전환](https://blog.kebi.dev/blog/2026-12-13-kakao-local-keyword-search-distance-accuracy-sort/) <sub>2026.12.13</sub>
 - [Flutter 인앱결제 시트가 &#39;결제 중&#39;에서 멈출 때: pending·Ask to Buy·지급 지연 처리](https://blog.kebi.dev/blog/2026-12-13-flutter-in-app-purchase-pending-ask-to-buy/) <sub>2026.12.13</sub>
 - [맥 로컬 한국어 STT 비교: Qwen3-ASR vs Whisper large-v3-turbo&lpar;MLX&rpar;](https://blog.kebi.dev/blog/2026-12-12-local-stt-qwen3-asr-vs-whisper-mlx/) <sub>2026.12.12</sub>
-- [Flutter 네이버 지도 경로가 너무 확대될 때: 512px 타일 줌 기준과 초기 카메라 계산](https://blog.kebi.dev/blog/2026-12-12-flutter-naver-map-zoom-fit-bounds-camera/) <sub>2026.12.12</sub>
-- [Flutter 펜 그리기 중 두 손가락 터치: ScaleGestureRecognizer onScaleEnd 함정](https://blog.kebi.dev/blog/2026-12-11-flutter-scalegesturerecognizer-two-finger-cancel-drawing/) <sub>2026.12.11</sub>
 <!-- BLOG-POST-LIST:END -->
 
 <sub>매일 [blog.kebi.dev](https://blog.kebi.dev) RSS에서 자동으로 갱신됩니다.</sub>
