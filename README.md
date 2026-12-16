@@ -55,11 +55,11 @@ AI를 질문에 답하는 도구가 아니라 **같이 일하는 팀**으로 씁
 
 ### ✍️ 최근 글
 
-<!-- BLOG-POST-LIST:START -->- [AI 에이전트에 브라우저 조작 도구를 붙일 때 만난 함정: 도구 설명 누락, 캡처 타이밍, 경로 가드 오판](https://blog.kebi.dev/blog/2026-12-14-ai-agent-browser-tool-pitfalls-screenshot/) <sub>2026.12.14</sub>
+<!-- BLOG-POST-LIST:START -->- [24GB GPU 한 장에서 vLLM·Ollama·Whisper 같이 돌리기: VRAM 실측과 keep_alive 함정](https://blog.kebi.dev/blog/2026-12-15-gpu-24gb-vram-vllm-ollama-whisper-sharing/) <sub>2026.12.15</sub>
+- [윈도 업데이트 자동 재부팅 후 Docker Desktop 컨테이너가 안 뜰 때: 로그인 없는 재부팅의 함정](https://blog.kebi.dev/blog/2026-12-15-windows-update-reboot-docker-desktop-not-starting/) <sub>2026.12.15</sub>
+- [AI 에이전트에 브라우저 조작 도구를 붙일 때 만난 함정: 도구 설명 누락, 캡처 타이밍, 경로 가드 오판](https://blog.kebi.dev/blog/2026-12-14-ai-agent-browser-tool-pitfalls-screenshot/) <sub>2026.12.14</sub>
 - [Slack 표 블록이 invalid_blocks로 거절될 때: column_settings의 null이 원인](https://blog.kebi.dev/blog/2026-12-14-slack-table-block-invalid-blocks-column-settings/) <sub>2026.12.14</sub>
 - [카카오 로컬 키워드 검색에서 역 이름이 안 나올 때: 거리순 정렬과 정확도순 전환](https://blog.kebi.dev/blog/2026-12-13-kakao-local-keyword-search-distance-accuracy-sort/) <sub>2026.12.13</sub>
-- [Flutter 인앱결제 시트가 &#39;결제 중&#39;에서 멈출 때: pending·Ask to Buy·지급 지연 처리](https://blog.kebi.dev/blog/2026-12-13-flutter-in-app-purchase-pending-ask-to-buy/) <sub>2026.12.13</sub>
-- [맥 로컬 한국어 STT 비교: Qwen3-ASR vs Whisper large-v3-turbo&lpar;MLX&rpar;](https://blog.kebi.dev/blog/2026-12-12-local-stt-qwen3-asr-vs-whisper-mlx/) <sub>2026.12.12</sub>
 <!-- BLOG-POST-LIST:END -->
 
 <sub>매일 [blog.kebi.dev](https://blog.kebi.dev) RSS에서 자동으로 갱신됩니다.</sub>
