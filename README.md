@@ -55,11 +55,11 @@ AI를 질문에 답하는 도구가 아니라 **같이 일하는 팀**으로 씁
 
 ### ✍️ 최근 글
 
-<!-- BLOG-POST-LIST:START -->- [Notion API로 워크스페이스 전체를 크롤링해 AI 에이전트용 문서 인덱스 만들기](https://blog.kebi.dev/blog/2026-12-16-notion-api-workspace-crawl-index-llm-agent/) <sub>2026.12.16</sub>
+<!-- BLOG-POST-LIST:START -->- [Flutter audioplayers iOS 루프 재생 끊김: AVAudioPlayer numberOfLoops로 해결](https://blog.kebi.dev/blog/2026-12-17-flutter-audioplayers-ios-loop-gap-avaudioplayer/) <sub>2026.12.17</sub>
+- [SmartThings API 유료화로 Home Assistant 연동 402 오류: 결제 후에도 안 풀릴 때](https://blog.kebi.dev/blog/2026-12-17-smartthings-api-402-home-assistant-reauth/) <sub>2026.12.17</sub>
+- [Notion API로 워크스페이스 전체를 크롤링해 AI 에이전트용 문서 인덱스 만들기](https://blog.kebi.dev/blog/2026-12-16-notion-api-workspace-crawl-index-llm-agent/) <sub>2026.12.16</sub>
 - [systemd ProtectHome=yes에서 PostgreSQL SSL 접속이 조용히 실패할 때: libpq와 ~/.postgresql](https://blog.kebi.dev/blog/2026-12-16-systemd-protecthome-postgresql-ssl-libpq-fail/) <sub>2026.12.16</sub>
 - [24GB GPU 한 장에서 vLLM·Ollama·Whisper 같이 돌리기: VRAM 실측과 keep_alive 함정](https://blog.kebi.dev/blog/2026-12-15-gpu-24gb-vram-vllm-ollama-whisper-sharing/) <sub>2026.12.15</sub>
-- [윈도 업데이트 자동 재부팅 후 Docker Desktop 컨테이너가 안 뜰 때: 로그인 없는 재부팅의 함정](https://blog.kebi.dev/blog/2026-12-15-windows-update-reboot-docker-desktop-not-starting/) <sub>2026.12.15</sub>
-- [AI 에이전트에 브라우저 조작 도구를 붙일 때 만난 함정: 도구 설명 누락, 캡처 타이밍, 경로 가드 오판](https://blog.kebi.dev/blog/2026-12-14-ai-agent-browser-tool-pitfalls-screenshot/) <sub>2026.12.14</sub>
 <!-- BLOG-POST-LIST:END -->
 
 <sub>매일 [blog.kebi.dev](https://blog.kebi.dev) RSS에서 자동으로 갱신됩니다.</sub>
