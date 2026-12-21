@@ -55,11 +55,11 @@ AI를 질문에 답하는 도구가 아니라 **같이 일하는 팀**으로 씁
 
 ### ✍️ 최근 글
 
-<!-- BLOG-POST-LIST:START -->- [Flutter audioplayers iOS 루프 재생 끊김: AVAudioPlayer numberOfLoops로 해결](https://blog.kebi.dev/blog/2026-12-17-flutter-audioplayers-ios-loop-gap-avaudioplayer/) <sub>2026.12.17</sub>
+<!-- BLOG-POST-LIST:START -->- [yt-dlp로 한국어 STT 테스트셋 만들기: 사람이 단 자막만 정답으로 쓰기](https://blog.kebi.dev/blog/2026-12-21-yt-dlp-human-subtitles-stt-test-dataset/) <sub>2026.12.21</sub>
+- [한국어 실시간 STT 5종 비교: 진짜 스트리밍 vs Whisper 반복 재인식](https://blog.kebi.dev/blog/2026-12-21-korean-streaming-stt-engine-benchmark-whisper/) <sub>2026.12.21</sub>
+- [Flutter audioplayers iOS 루프 재생 끊김: AVAudioPlayer numberOfLoops로 해결](https://blog.kebi.dev/blog/2026-12-17-flutter-audioplayers-ios-loop-gap-avaudioplayer/) <sub>2026.12.17</sub>
 - [SmartThings API 유료화로 Home Assistant 연동 402 오류: 결제 후에도 안 풀릴 때](https://blog.kebi.dev/blog/2026-12-17-smartthings-api-402-home-assistant-reauth/) <sub>2026.12.17</sub>
 - [Notion API로 워크스페이스 전체를 크롤링해 AI 에이전트용 문서 인덱스 만들기](https://blog.kebi.dev/blog/2026-12-16-notion-api-workspace-crawl-index-llm-agent/) <sub>2026.12.16</sub>
-- [systemd ProtectHome=yes에서 PostgreSQL SSL 접속이 조용히 실패할 때: libpq와 ~/.postgresql](https://blog.kebi.dev/blog/2026-12-16-systemd-protecthome-postgresql-ssl-libpq-fail/) <sub>2026.12.16</sub>
-- [24GB GPU 한 장에서 vLLM·Ollama·Whisper 같이 돌리기: VRAM 실측과 keep_alive 함정](https://blog.kebi.dev/blog/2026-12-15-gpu-24gb-vram-vllm-ollama-whisper-sharing/) <sub>2026.12.15</sub>
 <!-- BLOG-POST-LIST:END -->
 
 <sub>매일 [blog.kebi.dev](https://blog.kebi.dev) RSS에서 자동으로 갱신됩니다.</sub>
