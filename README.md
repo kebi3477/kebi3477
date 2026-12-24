@@ -55,11 +55,11 @@ AI를 질문에 답하는 도구가 아니라 **같이 일하는 팀**으로 씁
 
 ### ✍️ 최근 글
 
-<!-- BLOG-POST-LIST:START -->- [Flutter 앱에서 로그인 후 바뀐 조직 소속 반영하기: 사전 확인과 세션 동기화 API](https://blog.kebi.dev/blog/2026-12-22-flutter-auth-session-sync-org-membership/) <sub>2026.12.22</sub>
+<!-- BLOG-POST-LIST:START -->- [Electron 앱 중복 로그인 시 기존 PC 강제 로그아웃: ping 거절 처리와 보조 창 경쟁](https://blog.kebi.dev/blog/2026-12-23-electron-duplicate-login-force-logout-ping/) <sub>2026.12.23</sub>
+- [Flutter 앱에서 로그인 후 바뀐 조직 소속 반영하기: 사전 확인과 세션 동기화 API](https://blog.kebi.dev/blog/2026-12-22-flutter-auth-session-sync-org-membership/) <sub>2026.12.22</sub>
 - [온프레미스 한국어 STT 재측정: 동시 실행 영향과 Voxtral 맥 MLX·GPU vLLM 차이](https://blog.kebi.dev/blog/2026-12-22-voxtral-nemotron-stt-vllm-concurrent-benchmark/) <sub>2026.12.22</sub>
 - [yt-dlp로 한국어 STT 테스트셋 만들기: 사람이 단 자막만 정답으로 쓰기](https://blog.kebi.dev/blog/2026-12-21-yt-dlp-human-subtitles-stt-test-dataset/) <sub>2026.12.21</sub>
 - [한국어 실시간 STT 5종 비교: 진짜 스트리밍 vs Whisper 반복 재인식](https://blog.kebi.dev/blog/2026-12-21-korean-streaming-stt-engine-benchmark-whisper/) <sub>2026.12.21</sub>
-- [Flutter audioplayers iOS 루프 재생 끊김: AVAudioPlayer numberOfLoops로 해결](https://blog.kebi.dev/blog/2026-12-17-flutter-audioplayers-ios-loop-gap-avaudioplayer/) <sub>2026.12.17</sub>
 <!-- BLOG-POST-LIST:END -->
 
 <sub>매일 [blog.kebi.dev](https://blog.kebi.dev) RSS에서 자동으로 갱신됩니다.</sub>
