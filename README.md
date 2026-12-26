@@ -55,11 +55,11 @@ AI를 질문에 답하는 도구가 아니라 **같이 일하는 팀**으로 씁
 
 ### ✍️ 최근 글
 
-<!-- BLOG-POST-LIST:START -->- [contentEditable 인라인 편집기 설계: plaintext-only, 한글 IME 엔터 중복, 409 충돌 처리](https://blog.kebi.dev/blog/2026-12-24-contenteditable-plaintext-only-korean-ime-autosave/) <sub>2026.12.24</sub>
+<!-- BLOG-POST-LIST:START -->- [SmartThings에서 Zigbee2MQTT로 이전: Home Assistant 엔티티 ID 유지하기](https://blog.kebi.dev/blog/2026-12-26-home-assistant-zigbee2mqtt-migration-keep-entity-id/) <sub>2026.12.26</sub>
+- [Zigbee2MQTT linkquality가 10~40으로 낮을 때: USB 동글 위치와 간섭](https://blog.kebi.dev/blog/2026-12-26-zigbee2mqtt-linkquality-low-dongle-placement/) <sub>2026.12.26</sub>
+- [contentEditable 인라인 편집기 설계: plaintext-only, 한글 IME 엔터 중복, 409 충돌 처리](https://blog.kebi.dev/blog/2026-12-24-contenteditable-plaintext-only-korean-ime-autosave/) <sub>2026.12.24</sub>
 - [화자 인식 코사인 유사도가 짧은 발화에서 낮을 때: 발화 길이와 임계값](https://blog.kebi.dev/blog/2026-12-24-speaker-verification-utterance-length-threshold/) <sub>2026.12.24</sub>
 - [Electron 앱 중복 로그인 시 기존 PC 강제 로그아웃: ping 거절 처리와 보조 창 경쟁](https://blog.kebi.dev/blog/2026-12-23-electron-duplicate-login-force-logout-ping/) <sub>2026.12.23</sub>
-- [Flutter 앱에서 로그인 후 바뀐 조직 소속 반영하기: 사전 확인과 세션 동기화 API](https://blog.kebi.dev/blog/2026-12-22-flutter-auth-session-sync-org-membership/) <sub>2026.12.22</sub>
-- [온프레미스 한국어 STT 재측정: 동시 실행 영향과 Voxtral 맥 MLX·GPU vLLM 차이](https://blog.kebi.dev/blog/2026-12-22-voxtral-nemotron-stt-vllm-concurrent-benchmark/) <sub>2026.12.22</sub>
 <!-- BLOG-POST-LIST:END -->
 
 <sub>매일 [blog.kebi.dev](https://blog.kebi.dev) RSS에서 자동으로 갱신됩니다.</sub>
