@@ -55,11 +55,11 @@ AI를 질문에 답하는 도구가 아니라 **같이 일하는 팀**으로 씁
 
 ### ✍️ 최근 글
 
-<!-- BLOG-POST-LIST:START -->- [Windows nginx 1.13→1.30 업그레이드: &#39;ssl on;&#39; 제거로 기동 실패할 때](https://blog.kebi.dev/blog/2026-12-28-nginx-upgrade-ssl-on-directive-removed-windows/) <sub>2026.12.28</sub>
+<!-- BLOG-POST-LIST:START -->- [1분 미만 회의는 자동 알림 보류: 시험 녹음 노이즈를 거르는 기준값 설계](https://blog.kebi.dev/blog/2026-12-30-skip-notification-short-meeting-threshold/) <sub>2026.12.30</sub>
+- [macOS 27에서 다른 앱 창을 다른 데스크탑으로 옮기기: Mission Control 끌어 놓기 자동화](https://blog.kebi.dev/blog/2026-12-30-macos-move-window-to-space-mission-control-drag/) <sub>2026.12.30</sub>
+- [Windows nginx 1.13→1.30 업그레이드: &#39;ssl on;&#39; 제거로 기동 실패할 때](https://blog.kebi.dev/blog/2026-12-28-nginx-upgrade-ssl-on-directive-removed-windows/) <sub>2026.12.28</sub>
 - [STT 전사 고유명사 오인식 교정: 사전 치환과 LLM 후보 선택 후 코드 검증](https://blog.kebi.dev/blog/2026-12-28-stt-proper-noun-correction-dictionary-llm/) <sub>2026.12.28</sub>
 - [SmartThings에서 Zigbee2MQTT로 이전: Home Assistant 엔티티 ID 유지하기](https://blog.kebi.dev/blog/2026-12-26-home-assistant-zigbee2mqtt-migration-keep-entity-id/) <sub>2026.12.26</sub>
-- [Zigbee2MQTT linkquality가 10~40으로 낮을 때: USB 동글 위치와 간섭](https://blog.kebi.dev/blog/2026-12-26-zigbee2mqtt-linkquality-low-dongle-placement/) <sub>2026.12.26</sub>
-- [contentEditable 인라인 편집기 설계: plaintext-only, 한글 IME 엔터 중복, 409 충돌 처리](https://blog.kebi.dev/blog/2026-12-24-contenteditable-plaintext-only-korean-ime-autosave/) <sub>2026.12.24</sub>
 <!-- BLOG-POST-LIST:END -->
 
 <sub>매일 [blog.kebi.dev](https://blog.kebi.dev) RSS에서 자동으로 갱신됩니다.</sub>
